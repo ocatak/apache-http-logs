@@ -28,3 +28,11 @@ the objectives of this study can be summarized as follows:
 * to examine access log files for detections.
 
 ![Screenshot](overall.png)
+
+## License
+
+This dataset is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it for any purpose, including commercially, provided you give appropriate credit by citing:
+
+> M. Baş Seyyar, F. Ö. Çatak and E. Gül, "Detection of attack-targeted scans from the Apache HTTP Server access logs," *Applied Computing and Informatics, 2017*. doi:[10.1016/j.aci.2017.04.002](https://doi.org/10.1016/j.aci.2017.04.002)
+
+See [LICENSE](LICENSE) for the full license text.
