@@ -20,12 +20,24 @@ If you find those results useful please cite them :
     }
 
 ## Introduction
-This study seeks to obtain data which will help to address machine learning based malware research gaps. The specific objective of this study is to build a benchmark dataset for Windows operating system API calls of various malware. This is the first study to undertake metamorphic malware to build sequential API calls. It is hoped that this research will contribute to a deeper understanding of how metamorphic malware change their behavior (i.e. API calls) by adding meaningless opcodes with their own dissembler/assembler parts.
+A web application is visited for different reasons: by regular users, by crawlers and bots that index it, and by attackers who scan it for weaknesses before an attack. An attack-targeted scan is an early phase of a potential attack, so detecting it in the server's access logs gives defenders an early warning.
 
-the objectives of this study can be summarized as follows:
-* to detect vulnerability scans.
-* to detect XSS and SQLI attacks.
-* to examine access log files for detections.
+This dataset contains Apache HTTP Server access logs recorded while three widely used web vulnerability scanners scanned a test web server on a private lab network in December 2016. It was used to develop and evaluate a rule-based method that separates attack-oriented scans from other visits and also detects SQL injection (SQLi) and cross-site scripting (XSS) attempts.
+
+The objectives of the study were:
+* to detect vulnerability scans,
+* to detect XSS and SQLi attacks,
+* to do both by examining web server access log files.
+
+## Files
+
+| File | Scanner | Log lines |
+|---|---|---|
+| `acunetix.txt` | Acunetix | 6,538 |
+| `netsparker.txt` | Netsparker | 7,313 |
+| `w3af.txt` | w3af | 3,995 |
+
+Each line is one request in the Apache combined log format (client IP, timestamp, request line, status code, response size, referrer and user agent), enclosed in double quotes. All IP addresses belong to a private lab network.
 
 ![Screenshot](overall.png)
 
@@ -33,6 +45,6 @@ the objectives of this study can be summarized as follows:
 
 This dataset is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it for any purpose, including commercially, provided you give appropriate credit by citing:
 
-> M. Baş Seyyar, F. Ö. Çatak and E. Gül, "Detection of attack-targeted scans from the Apache HTTP Server access logs," *Applied Computing and Informatics, 2017*. doi:[10.1016/j.aci.2017.04.002](https://doi.org/10.1016/j.aci.2017.04.002)
+> M. Baş Seyyar, F. Ö. Çatak and E. Gül, "Detection of attack-targeted scans from the Apache HTTP Server access logs," *Applied Computing and Informatics*, vol. 14, no. 1, pp. 28–36, 2018. doi:[10.1016/j.aci.2017.04.002](https://doi.org/10.1016/j.aci.2017.04.002)
 
 See [LICENSE](LICENSE) for the full license text.
